@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/frozen_spruce_1915), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-11-12 |
+| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-11-12 |
 
 <!-- datadriven:index:end -->
 
